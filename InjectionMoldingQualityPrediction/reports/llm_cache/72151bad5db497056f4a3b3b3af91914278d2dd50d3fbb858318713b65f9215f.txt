@@ -1,0 +1,1 @@
+Operatör, döngü süresi ve dozajlama süresini 55.15 saniye olarak ayarlamalıdır. Eriyik yastığı de 5.89'a kadar ayarlanmalıdır. Bu ayarlamalar, eksik dolum (short shot) riskini azaltmak için necessarydir.

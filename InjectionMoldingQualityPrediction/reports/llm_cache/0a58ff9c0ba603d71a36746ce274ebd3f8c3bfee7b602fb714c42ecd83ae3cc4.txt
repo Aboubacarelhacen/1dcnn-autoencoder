@@ -1,0 +1,1 @@
+Operatör, döngü süresi ve dozajlama süresi için daha uzun süreler kullanmalısınız. Eksi dolum riski nedeniyle enjeksiyon süresi de daha uzun olmalıdır. Bu ayarlamalar, operatörün daha güvenli bir şekilde çalışmasını sağlayacaktır.

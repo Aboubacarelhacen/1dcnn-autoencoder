@@ -1,0 +1,1 @@
+Operatör, döngü süresi ve dozajlama süresi için daha uzun süreler kullanmalısınız. Eriyik yastığı de 5.89 seviyesine çıkarılmalıdır. Bu ayarlamalar, eksik dolum riskini azaltacaktır.

@@ -1,0 +1,14 @@
+feature,importance
+cycle_time,0.18545008834998297
+plasticizing_time,0.15841850878282876
+specific_injection_pressure_peak_value,0.1241303000707356
+filling_time,0.11103851540046192
+closing_force,0.09078190606140231
+mold_temperature,0.08644131553457564
+clamping_force_peak_value,0.07139582205891092
+melt_temperature,0.04784302743571825
+screw_position_at_the_end_of_hold_pressure,0.03691267413952877
+shot_volume,0.036637711245576667
+torque_mean_value_current_cycle,0.023662337386500785
+torque_peak_value_current_cycle,0.015525384319056774
+specific_back_pressure_peak_value,0.01176240921472048

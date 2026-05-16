@@ -1,15 +1,35 @@
-node_modules/
-.expo/
-dist/
-web-build/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
 .DS_Store
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+Thumbs.db
 
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Large raw datasets — re-downloaded via the loader scripts
+InjectionMoldingQualityPrediction/data/external/scatimdata/dataset1/
+InjectionMoldingQualityPrediction/data/external/scatimdata/*.zip
+
+# Matplotlib font cache
+matplotlib-*/

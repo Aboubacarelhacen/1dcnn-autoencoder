@@ -1,0 +1,315 @@
+{
+  "waveform_autoencoder": {
+    "n_training_cycles": 933,
+    "n_total_cycles": 1174,
+    "best_val_loss": 0.06157636269927025,
+    "per_cycle_mse_p50": 0.056148845702409744,
+    "per_cycle_mse_p95": 1.6495935320854174,
+    "per_cycle_mse_max": 374.50347900390625,
+    "training_seconds": 40.3,
+    "config": {
+      "epochs": 40,
+      "batch_size": 32,
+      "latent_dim": 64,
+      "learning_rate": 0.001
+    }
+  },
+  "evaluation": {
+    "alignment": {
+      "n_cycles_total_scalar": 1167,
+      "n_cycles_total_waveform": 1174,
+      "n_cycles_aligned": 1167,
+      "n_quality_columns": 2,
+      "quality_columns": [
+        "part_weight",
+        "dimension_distance_a"
+      ]
+    },
+    "labels": {
+      "source": "quality_deviation_flag from scalar pipeline (robust z-score on weight + distanceA, threshold=3.0)",
+      "positive_rate": 0.015424164524421594
+    },
+    "models": {
+      "scalar_isolation_forest": {
+        "roc_auc": 0.8587177255584566,
+        "precision_at_k": {
+          "5": 0.6,
+          "10": 0.6,
+          "20": 0.35,
+          "50": 0.2
+        },
+        "n_positive": 18,
+        "n_samples": 1167
+      },
+      "waveform_autoencoder": {
+        "roc_auc": 0.810850014505367,
+        "precision_at_k": {
+          "5": 0.2,
+          "10": 0.1,
+          "20": 0.05,
+          "50": 0.02
+        },
+        "n_positive": 18,
+        "n_samples": 1167
+      },
+      "fused_zscore_50_50": {
+        "roc_auc": 0.8333333333333333,
+        "precision_at_k": {
+          "5": 0.2,
+          "10": 0.1,
+          "20": 0.05,
+          "50": 0.02
+        },
+        "n_positive": 18,
+        "n_samples": 1167
+      },
+      "fused_rank_50_50": {
+        "roc_auc": 0.8635770234986946,
+        "precision_at_k": {
+          "5": 0.6,
+          "10": 0.4,
+          "20": 0.25,
+          "50": 0.2
+        },
+        "n_positive": 18,
+        "n_samples": 1167
+      }
+    },
+    "weight_sensitivity_rank": [
+      {
+        "weight_scalar": 0.0,
+        "roc_auc": 0.810850014505367
+      },
+      {
+        "weight_scalar": 0.05,
+        "roc_auc": 0.8161928246784644
+      },
+      {
+        "weight_scalar": 0.1,
+        "roc_auc": 0.8201334493762692
+      },
+      {
+        "weight_scalar": 0.15000000000000002,
+        "roc_auc": 0.8238564935692874
+      },
+      {
+        "weight_scalar": 0.2,
+        "roc_auc": 0.8282806304999516
+      },
+      {
+        "weight_scalar": 0.25,
+        "roc_auc": 0.8356783676627019
+      },
+      {
+        "weight_scalar": 0.30000000000000004,
+        "roc_auc": 0.8423508364761629
+      },
+      {
+        "weight_scalar": 0.35000000000000003,
+        "roc_auc": 0.8493375882409825
+      },
+      {
+        "weight_scalar": 0.4,
+        "roc_auc": 0.8547529252490087
+      },
+      {
+        "weight_scalar": 0.45,
+        "roc_auc": 0.8592495890146021
+      },
+      {
+        "weight_scalar": 0.5,
+        "roc_auc": 0.8635770234986946
+      },
+      {
+        "weight_scalar": 0.55,
+        "roc_auc": 0.8655110724301325
+      },
+      {
+        "weight_scalar": 0.6000000000000001,
+        "roc_auc": 0.8662363407794217
+      },
+      {
+        "weight_scalar": 0.65,
+        "roc_auc": 0.8643989942945557
+      },
+      {
+        "weight_scalar": 0.7000000000000001,
+        "roc_auc": 0.8641814137897689
+      },
+      {
+        "weight_scalar": 0.75,
+        "roc_auc": 0.8633836186055506
+      },
+      {
+        "weight_scalar": 0.8,
+        "roc_auc": 0.8629484575959772
+      },
+      {
+        "weight_scalar": 0.8500000000000001,
+        "roc_auc": 0.8627308770911905
+      },
+      {
+        "weight_scalar": 0.9,
+        "roc_auc": 0.8614253940624698
+      },
+      {
+        "weight_scalar": 0.9500000000000001,
+        "roc_auc": 0.8606517744898946
+      },
+      {
+        "weight_scalar": 1.0,
+        "roc_auc": 0.8587177255584566
+      }
+    ],
+    "seconds": 3.0
+  },
+  "counterfactual": {
+    "n_flagged_cycles": 94,
+    "successes": 92,
+    "success_rate": 0.9787234042553191,
+    "avg_steps_per_cycle": 3.1914893617021276,
+    "avg_features_changed": 3.1595744680851063,
+    "budget": 500,
+    "examples": [
+      {
+        "cycle_index": 0,
+        "initial_score": 0.06261795880840393,
+        "final_score": -0.010492557512382983,
+        "evaluations_used": 48,
+        "changes": [
+          {
+            "feature": "cycle_time",
+            "direction": "increase",
+            "original_value": 0.0,
+            "new_value": 55.145999908,
+            "delta": 55.145999908
+          }
+        ]
+      },
+      {
+        "cycle_index": 101,
+        "initial_score": 0.045582020027009285,
+        "final_score": -0.027747095031479097,
+        "evaluations_used": 140,
+        "changes": [
+          {
+            "feature": "mold_heating_circuit_1",
+            "direction": "decrease",
+            "original_value": 289.3999939,
+            "new_value": 274.70001221,
+            "delta": -14.699981690000016
+          },
+          {
+            "feature": "barrel_heating_zone_4",
+            "direction": "decrease",
+            "original_value": 267.79998779,
+            "new_value": 259.8999939,
+            "delta": -7.899993889999962
+          }
+        ]
+      },
+      {
+        "cycle_index": 102,
+        "initial_score": 0.062338906816719275,
+        "final_score": -0.02810679679136563,
+        "evaluations_used": 204,
+        "changes": [
+          {
+            "feature": "mold_heating_circuit_1",
+            "direction": "decrease",
+            "original_value": 289.20001221,
+            "new_value": 274.70001221,
+            "delta": -14.5
+          },
+          {
+            "feature": "barrel_heating_zone_4",
+            "direction": "decrease",
+            "original_value": 269.5,
+            "new_value": 259.8999939,
+            "delta": -9.600006099999973
+          },
+          {
+            "feature": "barrel_heating_zone_3",
+            "direction": "decrease",
+            "original_value": 260.0,
+            "new_value": 250.0,
+            "delta": -10.0
+          }
+        ]
+      },
+      {
+        "cycle_index": 103,
+        "initial_score": 0.06927768899293874,
+        "final_score": -0.0008873403087181764,
+        "evaluations_used": 204,
+        "changes": [
+          {
+            "feature": "mold_heating_circuit_1",
+            "direction": "decrease",
+            "original_value": 289.29998779,
+            "new_value": 274.70001221,
+            "delta": -14.599975579999978
+          },
+          {
+            "feature": "barrel_heating_zone_2",
+            "direction": "decrease",
+            "original_value": 262.29998779,
+            "new_value": 249.80000305,
+            "delta": -12.499984740000002
+          },
+          {
+            "feature": "barrel_heating_zone_3",
+            "direction": "decrease",
+            "original_value": 261.70001221,
+            "new_value": 250.0,
+            "delta": -11.700012210000011
+          }
+        ]
+      },
+      {
+        "cycle_index": 104,
+        "initial_score": 0.07410707753819235,
+        "final_score": -0.002911413730148138,
+        "evaluations_used": 264,
+        "changes": [
+          {
+            "feature": "barrel_heating_zone_5",
+            "direction": "decrease",
+            "original_value": 273.29998779,
+            "new_value": 260.0,
+            "delta": -13.299987789999989
+          },
+          {
+            "feature": "barrel_heating_zone_4",
+            "direction": "decrease",
+            "original_value": 272.29998779,
+            "new_value": 259.8999939,
+            "delta": -12.399993889999962
+          },
+          {
+            "feature": "barrel_heating_zone_6",
+            "direction": "decrease",
+            "original_value": 278.3999939,
+            "new_value": 265.0,
+            "delta": -13.399993900000027
+          },
+          {
+            "feature": "barrel_heating_zone_1",
+            "direction": "decrease",
+            "original_value": 251.1000061,
+            "new_value": 239.6000061,
+            "delta": -11.5
+          }
+        ]
+      }
+    ],
+    "seconds": 138.4
+  },
+  "llm_faithfulness": {
+    "n_cycles": 20,
+    "llm_pass_rate": 1.0,
+    "template_pass_rate": 1.0,
+    "model": "llama3.2:latest",
+    "seconds": 96.8
+  }
+}

@@ -1,0 +1,1 @@
+Operatör, döngü süresi 55.15 saniye olarak ayarlamalıdır. Bu ayarlamayla, düşük döngü süresi riski ve eksik dolum (short shot) riski azaltılacaktır. Operatör, bu ayarlamayı yaparken enjeksiyon ve dozajlama sürelerinin de uygun şekilde ayarlanmasını sağlaymalıdır.

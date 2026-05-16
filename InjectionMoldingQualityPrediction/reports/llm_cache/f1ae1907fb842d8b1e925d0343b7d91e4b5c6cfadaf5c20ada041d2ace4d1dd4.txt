@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde düşük sinyalleri göz önünde bulundurerek, daha yüksek dolum ve daha iyi kalite üretebilmeli. Operatör, önerilen ayarlamaları uygulamaya geçmeli ve bu değişiklikler ile üretim hattının performance'ünü iyileştirmelidir.

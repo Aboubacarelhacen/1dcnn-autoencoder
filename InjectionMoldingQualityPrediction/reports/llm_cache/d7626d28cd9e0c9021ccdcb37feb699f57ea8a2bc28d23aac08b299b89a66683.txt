@@ -1,0 +1,1 @@
+Operatör, özellikle dozajlama süresi ve silindir ısıtma bölgesinde yüksek değerlere dikkat etmelidir. Bu değerler, eksik dolum riski için endişe vericidir ve daha düşük değerlere çekilmelidir. Operatör, önerilen ayarlamaları uygulayarak risk skoruunu azaltabilir.

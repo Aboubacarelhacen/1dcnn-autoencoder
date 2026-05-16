@@ -1,0 +1,2 @@
+model,cv_weighted_f1,test_accuracy,test_weighted_precision,test_weighted_recall,test_weighted_f1
+Tuned Random Forest,0.9489747769271689,0.9381443298969072,0.9388137014086665,0.9381443298969072,0.9380506827317889

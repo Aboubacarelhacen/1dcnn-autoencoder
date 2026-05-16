@@ -1,0 +1,1 @@
+Operatör, döngü süresi ve enjeksiyon süresi için daha uzun süreler kullanmalısınız. Bu, eksik dolum riskini azaltmak ve kalıplamayı daha verimli hale getirmek için önemlidir. Lütfen bu ayarlamaları uygulayarak operasyonun verimliliğini artırmaya çalışın.

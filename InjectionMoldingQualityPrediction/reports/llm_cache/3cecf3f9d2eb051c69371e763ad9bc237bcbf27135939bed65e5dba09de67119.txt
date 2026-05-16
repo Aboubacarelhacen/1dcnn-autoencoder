@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde düşük sinyalleri görürse, bu durumun causesını ve corresponding ayarlamaları yapmalıdır. Operatör, recommended adjustment valuesine uymak suretiyle, shot riskini azaltabilir ve daha iyi sonuçlar elde edebilir.

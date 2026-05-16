@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde düşük sinyalleri göründüğü için, bu bölgelerde dolum değerlerini kontrol edebilir ve gerekli ayarlamaları yapabilir. Operatör, bu ayarlamalar ile risk skoru 0.87'in altına indirmeye çalışabilir.

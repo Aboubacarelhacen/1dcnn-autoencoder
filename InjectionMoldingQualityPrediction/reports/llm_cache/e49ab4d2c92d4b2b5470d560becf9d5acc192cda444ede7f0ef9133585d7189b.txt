@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde düşük sinyalleri göründüğü için, bu bölgelerde dolum değerlerini kontrol edebilir ve gerekli ayarlamaları yapabilir. Operatör, bu ayarlamaları yaparken, daha yüksek dolum değerleri için silindir ısıtma bölgesi 4 ve 5'ini 259.90 ve 260.00'a, respectively olarak ayarlayabilir.

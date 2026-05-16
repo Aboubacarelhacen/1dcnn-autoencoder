@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde yüksek sinyalleri ve potansiyel bir yanma izi riski olduğunu fark etti. Bu nedenle, recommended adjustmentlar uygulanarak, silindir ısıtma bölgesi 5 ve 6'ların değerleri azaltılmaya devam edecek ve operatör, bu değişikliklerin daha güvenli bir şekilde çalışmasını sağlayacaktır.

@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde düşük sinyalleri gördüğünde, daha yüksek dolum ve ısı seviyeleri için ayarlamaları yapmalidir. Eksik dolum (short shot) riski nedeniyle önerilen ayarlamalar, daha stabil ve verimli bir üretim süreci sunar. Operatör, bu ayarlamaları uygulayarak, kaliteyi artırmaya ve üretim hatalarını azaltmaya çalışmalıdır.

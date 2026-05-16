@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde düşük sinyalleri görürse, bu durum eksik dolum (short shot) riski ile ilgili olabilir. Operatör, önerilen ayarlamaları uygulayarak, bu riski minimuma indirmeye çalışmalıdır. Bu adjustmentlar, operatöre daha yüksek kalite ve precisionli plastik enjeksiyon kalıplaması sağlama fırsatı sunar.

@@ -1,0 +1,1 @@
+Operatör, döngü süresi ve dozajlama süresini 55.15 saniye ve 3.07 saniyeye ayarlamalıdır. Ayrıca silindir ısıtma bölgesinde 251.90 saniyeden daha yüksek bir değerle silindir 7'si ısıtılmış olmalıdır. Bu ajustmanlar, eksik dolum (short shot) riskini azaltmak için necessarydir.

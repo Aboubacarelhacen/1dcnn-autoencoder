@@ -1,0 +1,1 @@
+Operatör, silindir ısıtma bölgesinde düşük sinyalleri ve corresponding değerleri göz önünde bulundurerek, bu değerleri 235.10 ile 260.00 arasında ve 235.40 ile 259.90 arasında değiştirmelidir. Bu ayarlamalar, eksik dolum (short shot) riskini azaltmak için necessarydir. Operatör, bu ayarlamaları yaparken, silindir ısıtma bölgesinde düşük sinyalleri göz önünde bulundurmalıdır.

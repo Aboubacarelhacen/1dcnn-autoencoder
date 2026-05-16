@@ -1,0 +1,1 @@
+Operatör, döngü süresini 55.15 saniye ve enjeksiyon süresini 0.93 saniye olarak ayarlamalıdır, çünkü bu değerler düşük beingi gösteriyor ve bu durum eksik dolum riski ile ilgili. Bu ayarlamalar, operatörün daha verimli bir şekilde plastik enjeksiyon kalıplama yapmasını sağlayacaktır.
